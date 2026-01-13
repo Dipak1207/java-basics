@@ -1,2 +1,2 @@
 # java-basics
-Author-dipak rathod (gangapur)
+Author-dipak rathod (from gangapur)
